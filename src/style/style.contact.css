@@ -1,0 +1,194 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
+/* ================= BODY ================= */
+body {
+    font-family: "Montserrat", sans-serif;
+    color: #fff;
+    background: linear-gradient(
+        to right,
+        rgb(16, 16, 79) 30%,
+        black 40%
+    );
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    padding: 30px 0;
+    background: transparent;
+}
+
+.Name {
+    font-family: "Audiowide", sans-serif;
+    font-size: 22px;
+}
+
+/* ================= MENU ================= */
+.choice a {
+    font-size: 20px;
+    margin-right: 40px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.choice a:hover {
+    color: rgb(193, 180, 180);
+    transform: scale(1.1);
+}
+
+.choice .contact {
+    border-bottom: 2px solid #fff;
+}
+
+/* ================= CONTACT SECTION ================= */
+.contact-section {
+    min-height: 100vh;
+    padding-top: 120px; /* jarak dari navbar */
+    display: flex;
+    align-items: center;
+}
+
+/* ================= WRAPPER ================= */
+.contact-wrapper {
+    width: 100%;
+    display: flex;
+    padding: 0 80px;
+    margin-left: 9vw;
+}
+
+/* ================= LEFT INFO ================= */
+.contact-info {
+    width: 45%;
+    padding: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+.contact-info h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* ================= RIGHT FORM ================= */
+.contact-form {
+    width: 45%;
+    padding: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+/* ================= FORM ELEMENT ================= */
+.contact-form h2 {
+    margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+.contact-form textarea {
+    border-radius: 15px;
+    resize: none;
+    height: 120px;
+}
+
+/* ================= BUTTON ================= */
+.contact-form button {
+    padding: 10px 30px;
+    border: 1px solid #fff;
+    border-radius: 25px;
+    background: transparent;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #00e8e0;
+    color: #000;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .contact-wrapper {
+        flex-direction: column;
+        padding: 0 30px;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+    }
+
+    .choice a {
+        margin-right: 15px;
+        font-size: 16px;
+    }
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+
+    margin-bottom: 18px;
+    line-height: 1.6;
+}
+
+.info-item i {
+    font-size: 18px;
+    min-width: 22px; /* bikin icon sejajar */
+    margin-top: 4px;
+    color: #00e8e0;
+}
+
+.info-item span {
+    font-size: 15px;
+    color: #f1f1f1;
+}
+
+.info-item:hover {
+    transform: translateX(5px);
+    transition: 0.3s;
+}
+
+.info-item i {
+    background: rgba(255,255,255,0.1);
+    padding: 8px;
+    border-radius: 50%;
+}
+
+.info-item:not(:last-child) {
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}

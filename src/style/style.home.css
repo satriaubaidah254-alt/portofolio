@@ -1,0 +1,101 @@
+body {
+    background: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    font-family: "Montserrat", sans-serif;
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(to right, rgb(16, 16, 79) 30%, black 40%);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    padding: 30px;
+
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.Name {
+    font-family: "Audiowide", sans-serif;
+}
+
+.choice a {
+    font-size: 20px;
+    margin-right: 40px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    transition: all 0.3s ease;
+
+    font-weight: 500;
+}
+
+.choice a:hover {
+    color: rgb(193, 180, 180);
+    transform: scale(1.1);
+    font-size: 19px;
+}
+
+.home {
+    border-bottom: 2px solid #ffffff;
+}
+
+section {
+    min-height: 100vh;
+    padding: 2rem 8% 1rem;
+    margin-bottom: 100px;
+}
+
+.container {
+    margin-bottom: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+}
+
+.container-img img {
+    width: 20vw;
+    border-radius: 50%;
+}
+
+.container-opsi a {
+    align-items: start;
+}
+
+.content {
+    font-size: 20px;
+}
+
+#typing-name {
+    border-right: 3px solid rgb(20, 20, 82);
+    padding-right: 5px;
+    white-space: nowrap;
+    animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+
+    0%,
+    50% {
+        border-color: transparent;
+    }
+
+    100% {
+        border-color: rgb(20, 20, 82);
+    }
+}
+
+.content .ubai {
+    color: rgb(20, 20, 82);
+
+}
+
+.content .position {
+    color: rgb(29, 29, 91);
+    border-bottom: 2px solid white
+}

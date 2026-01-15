@@ -1,0 +1,89 @@
+body {
+    background: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    font-family: "Montserrat", sans-serif;
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(to right, rgb(16, 16, 79) 30%, black 40%);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    padding: 30px;
+
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.Name {
+    font-family: "Audiowide", sans-serif;
+}
+
+.choice a {
+    font-size: 20px;
+    margin-right: 40px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    transition: all 0.3s ease;
+
+    font-weight: 500;
+}
+
+.choice a:hover {
+    color: rgb(193, 180, 180);
+    transform: scale(1.1);
+    font-size: 19px;
+}
+
+.about {
+    border-bottom: 2px solid #ffffff;
+}
+
+section {
+    min-height: 100vh;
+    padding: 2rem 8% 1rem;
+    margin-bottom: 100px;
+}
+
+.galeri h2 {
+    line-height: 4;
+    margin-left: 28vw;
+
+}
+
+.container-img {
+    display: flex;
+    align-items: center;
+    gap: 5vw;
+}
+
+.container-img img {
+    width: 25vw;
+    border-radius: 20%;
+    margin-top: 10vw;
+}
+
+.container-nama h3 {
+    font-size: 80px;
+    width: 100px;
+    font-family: "Audiowide", sans-serif;
+    margin-bottom: 10px;
+    margin-top: px;
+
+}
+
+.container-nama span {
+    color: rgb(21, 21, 86);
+    font-family: "Audiowide", sans-serif;
+}
+
+.p p {
+    font-size: 15px;
+    font-family: "Audiowide", sans-serif;
+}
+
